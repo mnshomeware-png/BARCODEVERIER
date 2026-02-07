@@ -1,0 +1,2 @@
+# BARCODEVERIER
+Barcode Verification PWA
